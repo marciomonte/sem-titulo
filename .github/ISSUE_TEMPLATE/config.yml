@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Abrir a fonte no fommt
+    url: http://localhost:3011/app/space/8c5e640c-6be1-42af-9f0f-cc7fde612a95/visit
+    about: O espaço onde a fonte é desenhada e versionada.
